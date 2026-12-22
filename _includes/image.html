@@ -6,7 +6,11 @@ Source: https://superdevresources.com/image-caption-jekyll/
 {% if include.url %}
 <a href="{{ include.url }}" title="{{ include.title }}" target="_blank">
 {% endif %}
+{% if include.video %}
+<video class="autoplay-video" src="{{ include.video }}" poster="{{ include.poster }}" width="{{ include.width }}" height="{{ include.height }}" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
+{% else %}
 <img src="{{ include.img }}" alt="{{ include.title }}"/>
+{% endif %}
 {% if include.url %}
 </a>
 {% endif %}

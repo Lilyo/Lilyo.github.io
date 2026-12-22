@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "An unsupervised method for removing the occlusion errors that stereo calibration introduces into ToF camera depth completion."
 title: "Removing Occlusion Errors in ToF Camera Depth Completion Using Stereo-Aware Augmentation"
 tags: [Linux,Python]
 
@@ -23,7 +24,7 @@ This article introduces how we tackle occlusion errors in depth completion cause
 
 <a id="fig1"></a>
 {% include image.html
-   img="/data/stereo_calib_aug/Overview.png"
+   img="/data/stereo_calib_aug/Overview.webp"
    caption="Fig. 1: Removing occlusion errors in ToF depth maps. Given a color image and a sparse depth map (first column), 
    we overlay the two images to visualize the impact of occlusion errors caused by dual-camera calibration (top of the second column), 
    and show the sparse depth masked by the estimated confidence mask (bottom of the second column). The state-of-the-art depth completion model 
@@ -72,7 +73,7 @@ is likely to be a complete solution to the occlusion problem in depth completion
 
 <a id="fig2"></a>
 {% include image.html
-   img="/data/stereo_calib_aug/Problem.png"
+   img="/data/stereo_calib_aug/Problem.webp"
    caption="Fig. 2: Occlusion errors degrade the results of the state-of-the-art depth completion method EMDC [[2][hou2022emdc]]."
 %}
 
@@ -141,7 +142,7 @@ to obtain an improved sparse depth and achieve superior depth completion results
 
 <a id="fig5"></a>
 {% include image.html
-   img="/data/stereo_calib_aug/Result_2.png"
+   img="/data/stereo_calib_aug/Result_2.webp"
    caption="Fig. 5: Qualitative results of our method. EMDC tends to make mistakes in regions with occlusion errors. 
    In contrast, our method learns a confidence mask to filter out occlusion errors and produces accurate, sharp object boundaries."
 %}

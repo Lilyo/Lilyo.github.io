@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "How I designed the Node Attention Module: a plug-and-play module that extracts sub-actions on top of existing action detection approaches."
 title: "Exploring Sub-Actions via Node Attention Module"
 tags: [Linux,Python]
 
@@ -15,7 +16,9 @@ Our goal is to provide a plug-and-play module that extracts sub-actions on top o
 
 <a id="fig1"></a>
 {% include image.html
-   img="/data/subaction/demo.gif"
+   video="/data/subaction/demo.mp4"
+   poster="/data/subaction/demo-poster.jpg"
+   width="600" height="248"
    caption="Fig. 1: A complex human activity is usually sub-divided into unit-actions [[19][Hou_2017_BMVC]]."
 %}
 
@@ -303,8 +306,7 @@ Publishing. ISBN 978-3-030-58595-2.
 [[10][ping2021exploring]] Ping Li, Qinghao Ye, Luming Zhang, Li Yuan, Xianghua
 Xu, and Ling Shao. Exploring global diverse atten-
 tion via pairwise temporal relation for video summariza-
-tion. Pattern Recognition, 111:107677, 2021. ISSN 0031-3203. doi: https://doi.org/10.1016/j.patcog.2020. 107677. URL https://www.sciencedirect.com/
-science/article/pii/S0031320320304805.
+tion. Pattern Recognition, 111:107677, 2021. ISSN 0031-3203. doi: https://doi.org/10.1016/j.patcog.2020.107677. URL https://www.sciencedirect.com/science/article/pii/S0031320320304805.
 
 [[11][Luo_2021_CVPR]] Wang Luo, Tianzhu Zhang, Wenfei Yang, Jingen Liu, Tao
 Mei, Feng Wu, and Yongdong Zhang. Action unit memory
@@ -378,4 +380,4 @@ BMVC. Vol. 2. 2017.
 [Piergiovanni2017Subevents]: https://www.aaai.org/ocs/index.php/AAAI/AAAI17/paper/download/15005/14307
 [Sener_2018_CVPR]: https://openaccess.thecvf.com/content_cvpr_2018/papers/Sener_Unsupervised_Learning_and_CVPR_2018_paper.pdf
 [Carreira_2017_CVPR]: https://openaccess.thecvf.com/content_cvpr_2017/papers/Carreira_Quo_Vadis_Action_CVPR_2017_paper.pdf
-[Hou_2017_BMVC]: http://www.bmva.org/bmvc/2017/papers/paper091/paper091.pdf
+[Hou_2017_BMVC]: https://bmva-archive.org.uk/bmvc/2017/papers/paper091/paper091.pdf

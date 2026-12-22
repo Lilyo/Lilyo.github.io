@@ -97,7 +97,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
     <div class="disclosure-body">
       <p>This article introduces a proactive home security framework leveraging Large Language Models (LLMs) to analyze video feeds, detect suspicious activities,
       and engage in real-time communication with homeowners, revolutionizing traditional surveillance systems.</p>
-      <p class="news-media"><a href="/2024/04/16/llm_guard/"><img src="/data/llm_guard/demo.gif" alt="LLM home security guard demo" loading="lazy"></a></p>
+      <p class="news-media"><a href="/2024/04/16/llm_guard/"><video class="autoplay-video" src="/data/llm_guard/demo.mp4" poster="/data/llm_guard/demo-poster.jpg" width="1280" height="720" aria-label="LLM home security guard demo" muted loop playsinline preload="none"></video></a></p>
     </div>
   </details>
 </div>
@@ -112,7 +112,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
     <div class="disclosure-body">
       <p>In this article, we propose a method for addressing occlusion errors in depth completion caused by stereo calibration.
       Our unsupervised training procedure, not relying on any ground-truth data, combines pseudo labels generation and confidence estimation to reduce the amount of error introduced into the depth map for depth completion.</p>
-      <p class="news-media"><a href="/2023/06/15/stereo_calib_aug/"><img src="/data/stereo_calib_aug/Overview.png" alt="Occlusion error removal overview" loading="lazy"></a></p>
+      <p class="news-media"><a href="/2023/06/15/stereo_calib_aug/"><img src="/data/stereo_calib_aug/Overview.webp" alt="Occlusion error removal overview" loading="lazy"></a></p>
     </div>
   </details>
 </div>
@@ -127,7 +127,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
     <div class="disclosure-body">
       <p>This article introduces how I designed Node Attention Module from scratch under certain conditions.
       Our goal is to provide a plug-and-play module to extract sub-actions upon any existing action detection approaches.</p>
-      <p class="news-media"><a href="/2022/03/23/subaction/"><img src="/data/subaction/demo.gif" alt="Sub-action exploration demo" loading="lazy"></a></p>
+      <p class="news-media"><a href="/2022/03/23/subaction/"><video class="autoplay-video" src="/data/subaction/demo.mp4" poster="/data/subaction/demo-poster.jpg" width="600" height="248" aria-label="Sub-action exploration demo" muted loop playsinline preload="none"></video></a></p>
     </div>
   </details>
 </div>
@@ -158,7 +158,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 
 <div class="news-item">
   <div class="news-head">
-    <span class="news-title">ML Application: ACSIS Smart Charging Cable with In-Air Gesturing</span>
+    <span class="news-title">ML Application: ACASIS Smart Charging Cable with In-Air Gesturing</span>
     <span class="date-badge">Nov. 2020 – Jun. 2021</span>
   </div>
   <details class="disclosure">
@@ -166,7 +166,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
     <div class="disclosure-body">
       <p>The first commercial product using the KaiKuTeK AI solution was launched by the SDK team in 2021.
       It is a symbolic product to push for low power and low-latency deep learning models, computing hardware, and systems for inference on edge devices.</p>
-      <p class="news-media"><a href="https://item.m.jd.com/product/10032443440052.html" target="_blank" rel="noopener"><img src="/images/application/ACASIS.gif" alt="ACSIS smart charging cable with in-air gesturing" loading="lazy"></a></p>
+      <p class="news-media"><a href="https://item.m.jd.com/product/10032443440052.html" target="_blank" rel="noopener"><img src="/images/application/ACASIS.gif" alt="ACASIS smart charging cable with in-air gesturing" loading="lazy"></a></p>
     </div>
   </details>
 </div>
@@ -264,6 +264,15 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 <div class="pub-timeline">
 
 <div class="tl-group">
+<span class="tl-year">2024</span>
+<div class="row-main">
+  <h3>Impulse-like gesture recognition method, and impulse-like gesture recognition system</h3>
+  <p class="row-cite">Mike Chun-Hung Wang, Chun-Hsuan Kuo, Wen-Jyi Hwang, Guan-Sian Wu, Chieh Wu, Wen-Yen Chou, <strong>You-Feng Wu</strong>, Fang Li, Wen-Yen Chang. 2024. U.S. Patent 11,892,562 B2, filed Oct. 30, 2020.</p>
+  <a class="chip-link" href="https://patents.google.com/patent/US11892562B2/en" target="_blank" rel="noopener"><i class="fa fa-external-link"></i> Google Patents</a>
+</div>
+</div>
+
+<div class="tl-group">
 <span class="tl-year">2023</span>
 <div class="row-main">
   <h3>General gesture detection method and general gesture detection device</h3>
@@ -295,14 +304,6 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 </div>
 </div>
 
-<div class="tl-group">
-<span class="tl-year">2020</span>
-<div class="row-main">
-  <h3>Impulse-like gesture recognition method and impulse-like gesture recognition system</h3>
-  <p class="row-cite">You-Feng Wu. 2020. U.S. Patent Application 17/084,986, filed Oct. 30, 2020. Patent pending.</p>
-</div>
-</div>
-
 </div>
 
 </section>
@@ -321,7 +322,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 
 <article class="pub-card">
   <a class="pub-thumb" href="https://github.com/Lilyo/DEN" target="_blank" rel="noopener">
-    <img src="/images/publications/den.png" alt="DEN depth completion results" loading="lazy">
+    <img src="/images/publications/den.webp" alt="DEN depth completion results" loading="lazy">
   </a>
   <div class="pub-body">
     <a class="pub-title" href="https://ieeexplore.ieee.org/document/9413146" target="_blank" rel="noopener">DEN: Disentangling and Exchanging Network for Depth Completion</a>
@@ -356,7 +357,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 
 <article class="pub-card">
   <a class="pub-thumb" href="https://github.com/Lilyo/Parking-Space-Inference" target="_blank" rel="noopener">
-    <img src="/images/publications/multi_task.gif" alt="On-street parking space status inference" loading="lazy">
+    <video class="autoplay-video" src="/images/publications/multi_task.mp4" poster="/images/publications/multi_task-poster.jpg" width="600" height="338" aria-label="On-street parking space status inference" muted loop playsinline preload="none"></video>
   </a>
   <div class="pub-body">
     <a class="pub-title" href="https://ieeexplore.ieee.org/document/8743537" target="_blank" rel="noopener">Semi-supervised and Multi-task Learning for On-street Parking Space Status Inference</a>
@@ -444,7 +445,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 
 <article class="pub-card">
   <a class="pub-thumb" href="https://github.com/Lilyo/EBMA" target="_blank" rel="noopener">
-    <img src="/images/publications/ebma.gif" alt="Exhaustive block matching algorithm demo" loading="lazy">
+    <video class="autoplay-video" src="/images/publications/ebma.mp4" poster="/images/publications/ebma-poster.jpg" width="702" height="382" aria-label="Exhaustive block matching algorithm demo" muted loop playsinline preload="none"></video>
   </a>
   <div class="pub-body">
     <a class="pub-title" href="https://github.com/Lilyo/EBMA" target="_blank" rel="noopener">The Study of Integer-/Half-Pixel Exhaustive Block Matching Algorithm for Motion Estimation</a>
@@ -464,7 +465,7 @@ My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resol
 
 <article class="pub-card">
   <a class="pub-thumb" href="https://www.youtube.com/watch?v=LuUTbhfWlVQ" target="_blank" rel="noopener">
-    <img src="/images/publications/slam.gif" alt="ORB-SLAM2 running on NVIDIA Jetson TX2" loading="lazy">
+    <video class="autoplay-video" src="/images/publications/slam.mp4" poster="/images/publications/slam-poster.jpg" width="520" height="294" aria-label="ORB-SLAM2 running on NVIDIA Jetson TX2" muted loop playsinline preload="none"></video>
   </a>
   <div class="pub-body">
     <a class="pub-title" href="https://www.youtube.com/watch?v=LuUTbhfWlVQ" target="_blank" rel="noopener">ORB-SLAM2 runs in real-time on an NVIDIA Jetson TX2</a>

@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "A summary of depth completion with twin surface extrapolation, which models foreground and background depth to resolve ambiguity at occlusion boundaries."
 title: "Paper Summary: Depth Completion with Twin Surface Extrapolation at Occlusion Boundaries"
 tags: [Linux,Python]
 
@@ -30,7 +31,7 @@ This article details the elegant design of twin-surface extrapolation proposed b
 
 <a id="fig1"></a>
 {% include image.html
-   img="/data/twin_surface/goal.png"
+   img="/data/twin_surface/goal.webp"
    caption="Fig. 1: The depth completion task."
 %}
 
@@ -153,7 +154,9 @@ and dynamically change the ratio of $p_1$ to $p_2$ to show that a properly restr
 
 <a id="fig4"></a>
 {% include image.html
-   img="/data/twin_surface/p_change.gif"
+   video="/data/twin_surface/p_change.mp4"
+   poster="/data/twin_surface/p_change-poster.jpg"
+   width="1082" height="656"
    caption="Fig. 4: The behavior of the foreground depth estimator."
 %}
 
@@ -212,7 +215,7 @@ We also draw the loss surface of $L(\sigma)$ in <a href="#fig5">Fig. 5</a>; the 
 
 <a id="fig5"></a>
 {% include image.html
-   img="/data/twin_surface/func_f.png"
+   img="/data/twin_surface/func_f.webp"
    caption="Fig. 5: The loss surface of $L(\sigma)$."
 %}
 
@@ -267,7 +270,7 @@ Note that, by doing so, Constraints 1 and 2 mentioned above are also satisfied.
 
 <a id="fig7"></a>
 {% include image.html
-   img="/data/twin_surface/cmp_sota.png"
+   img="/data/twin_surface/cmp_sota.webp"
    caption="Fig. 7: Comparison of the proposed method with the state of the art."
 %}
 
