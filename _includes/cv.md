@@ -4,6 +4,7 @@
 <p class="intro">
 I am a Principal Engineer at <b>Artilux Inc.</b> in Taiwan. My research goal is to achieve visual intelligence for real-world applications
 and study advanced topics in <b>machine learning</b> and <b>computer vision</b>.
+My current work focuses on <b>non-invasive bio-sensing</b>, combining time-resolved diffuse optics with machine learning.
 </p>
 {:/nomarkdown}
 
@@ -25,12 +26,10 @@ and study advanced topics in <b>machine learning</b> and <b>computer vision</b>.
   <div class="xp-detail">
     <span class="xp-detail-label">Research Field</span>
     <ul>
-      <li>DCS (Diffuse Correlation Spectroscopy)</li>
-      <li>TCSPC (Time-Correlated Single-Photon Counting)</li>
-      <li>Bio-sensing (HRM / BPM / BGM)</li>
+      <li>Non-invasive Bio-sensing: Time-Domain Diffuse Reflectance Spectroscopy (TD-DRS), Diffuse Correlation Spectroscopy (DCS)</li>
       <li>Depth Completion</li>
       <li>Neural SLAM</li>
-      <li>On-device AI inferencing</li>
+      <li>On-device AI Inferencing</li>
     </ul>
   </div>
 </article>
